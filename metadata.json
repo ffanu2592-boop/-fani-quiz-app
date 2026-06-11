@@ -1,6 +1,0 @@
-{
-  "name": "Fani Quiz",
-  "description": "An elegant, comprehensive offline quiz app designed with an Android-styled mobile frame. Supports multiple subjects, detailed progress analytics, and custom CSV question uploads.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
